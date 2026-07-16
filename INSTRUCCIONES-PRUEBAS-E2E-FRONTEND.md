@@ -36,9 +36,9 @@ Antes de escribir las pruebas, **prueba a mano en el navegador** que:
 - Puedes crear una reserva en `http://localhost:3000/reservar`
 - Puedes iniciar sesión como admin en `http://localhost:3000` (la pantalla de
   login está en la ruta raíz, no en `/admin/login` como dice el README viejo).
-  Usuario: `admin@reservas.com`. La contraseña varía según la docs viejas
-  (`password` o `admin123`) — prueba ambas, la que funcione es la real. Si
-  ninguna funciona, avísame y revisamos el `schema.sql`.
+  Usuario: `admin@reservas.com`, contraseña: `password` (confirmado contra el
+  hash bcrypt de `schema.sql` — `admin123` de INSTRUCCIONES.md está mal, ignora
+  esa doc).
 
 ## 1. Instalar Cypress
 
@@ -122,7 +122,7 @@ describe('Confirmar reserva como admin', () => {
     cy.visit('/');
 
     cy.get('input[placeholder="admin@reservas.com"]').type('admin@reservas.com');
-    cy.get('input[placeholder="Tu contraseña"]').type('password'); // ajusta si no es esta
+    cy.get('input[placeholder="Tu contraseña"]').type('password');
 
     cy.contains('button', 'Iniciar Sesión').click();
 
