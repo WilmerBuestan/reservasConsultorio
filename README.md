@@ -103,8 +103,8 @@ Este sistema está especialmente diseñado para empresas de servicios que requie
 ### 1. Clonar el Repositorio
 
 ```bash
-git clone https://github.com/xOkimurax/Reservas.git
-cd Reservas
+git clone https://github.com/WilmerBuestan/reservasConsultorio.git
+cd reservasConsultorio
 ```
 
 ### 2. Base de Datos
@@ -390,16 +390,6 @@ Este proyecto está bajo la Licencia **Creative Commons Attribution-NonCommercia
 **Copyright © 2024 Oscar Matias Vera González. Todos los derechos reservados.**
 
 Ver el archivo `LICENSE` para los términos completos de la licencia.
-
-que hay que hacer con cloude:
-
-2 unitarias
-2 end to end por cad aintegrante
-
-creamos este nuevo repositorio, eliminamos todas las referencias
-poner en los commits que se vean las prubas unitarias y pruebas end to end
-el ropositorio creado sin readme es:
-git remote add origin https://github.com/WilmerBuestan/reservasConsultorio.git
 
 
 y no hagas todo tu guiame como hacer porque en git hub no has de poder tocar todo yo voy haciendo y vamos probando
