@@ -43,6 +43,11 @@ yarn-error.log*
 lerna-debug.log*
 .pnpm-debug.log*
 
+# Cypress artifacts generados en cada corrida
+frontend/cypress/screenshots/
+frontend/cypress/videos/
+frontend/cypress/downloads/
+
 # Runtime data
 pids
 *.pid
