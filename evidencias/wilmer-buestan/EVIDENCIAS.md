@@ -7,10 +7,10 @@ referenciadas abajo están en esta misma carpeta.
 
 ## Checklist
 
-- [ ] `unitaria-1.png` — ServicioServiceTest
-- [ ] `unitaria-2.png` — ReservaServiceTest
-- [ ] `e2e-1.png` — ReservaFlowE2ETest
-- [ ] `e2e-2.png` — AuthFlowE2ETest
+- [x] `unitaria-1.png` — ServicioServiceTest
+- [x] `unitaria-2.png` — ReservaServiceTest
+- [x] `e2e-1.png` — ReservaFlowE2ETest
+- [x] `e2e-2.png` — AuthFlowE2ETest
 
 ---
 
@@ -22,18 +22,12 @@ Todos los comandos se corren desde la carpeta `backend/` del proyecto:
 cd backend
 ```
 
-No necesitas PostgreSQL corriendo para estos comandos — las 4 pruebas usan
+No necesitamos para estas pruebas el PostgreSQL corriendo para estos comandos — las 4 pruebas usan
 una base de datos H2 en memoria que se crea y se destruye sola en cada
-corrida (por eso funcionan igual en tu máquina y en la de cualquiera que
-clone el repo).
+corrida (por eso funcionan igual en cualquiera que
+clone el repo sin novedad).
 
-Para cada prueba de abajo:
-1. Corre el comando indicado y espera a que termine.
-2. Toma una captura de **toda la terminal visible**, que incluya: el comando
-   que escribiste, el nombre de la clase de prueba, y la línea final de
-   resultado (`Tests run: ... Failures: 0, Errors: 0` y `BUILD SUCCESS`).
-3. Guarda la imagen en esta carpeta con el nombre exacto indicado (PNG).
-4. Marca el checkbox de arriba.
+
 
 ---
 
