@@ -14,4 +14,4 @@ Cada captura debe mostrar el nombre de la clase/prueba y el resultado
 ## Carpetas
 
 - [`wilmer-buestan/`](wilmer-buestan/) — 2 unitarias + 2 e2e de backend
-- [`masapanta/`](masapanta/) — 2 e2e de frontend
+- [`masapanta/`](masapanta/) — 4 e2e de frontend
