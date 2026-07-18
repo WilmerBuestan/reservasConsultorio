@@ -158,6 +158,16 @@ o en modo interactivo (mejor para depurar mientras escribes):
 npx cypress open
 ```
 
+## 4.1 Evidencias
+
+Cuando cada prueba pase, toma una captura de la ventana de Cypress mostrando
+el check verde y el nombre de la prueba, y guárdala en:
+
+```
+evidencias/masapanta/e2e-1.png   # crear-reserva.cy.js
+evidencias/masapanta/e2e-2.png   # confirmar-reserva.cy.js
+```
+
 ## 5. Commits (uno por prueba, no todo junto)
 
 ```bash
