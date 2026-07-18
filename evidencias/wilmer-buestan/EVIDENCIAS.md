@@ -29,8 +29,6 @@ clone el repo sin novedad).
 
 
 
----
-
 ## Prueba unitaria 1 — ServicioServiceTest
 
 Qué prueba: la lógica de `ServicioService` con Mockito (sin base de datos
@@ -50,6 +48,11 @@ Salida esperada (al final del log):
 [INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
 [INFO] BUILD SUCCESS
 ```
+
+
+Referencia en este documento:
+
+![ServicioServiceTest](unitaria-1.png)
 
 ---
 
@@ -72,6 +75,10 @@ Salida esperada:
 [INFO] BUILD SUCCESS
 ```
 
+
+![ReservaServiceTest](unitaria-2.png)
+
+---
 
 ## Prueba end-to-end 1 — ReservaFlowE2ETest
 
@@ -96,6 +103,10 @@ Salida esperada:
 ```
 
 
+![ReservaFlowE2ETest](e2e-1.png)
+
+---
+
 ## Prueba end-to-end 2 — AuthFlowE2ETest
 
 Qué prueba: el flujo completo de login — crea un usuario administrador real
@@ -117,6 +128,10 @@ Salida esperada:
 [INFO] BUILD SUCCESS
 ```
 
+
+![AuthFlowE2ETest](e2e-2.png)
+
+---
 
 ## Notas
 
