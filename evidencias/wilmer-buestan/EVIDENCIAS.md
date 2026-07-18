@@ -51,12 +51,6 @@ Salida esperada (al final del log):
 [INFO] BUILD SUCCESS
 ```
 
-Captura → guardar como **`unitaria-1.png`**
-
-Referencia en este documento:
-
-![ServicioServiceTest](unitaria-1.png)
-
 ---
 
 ## Prueba unitaria 2 — ReservaServiceTest
@@ -78,11 +72,6 @@ Salida esperada:
 [INFO] BUILD SUCCESS
 ```
 
-Captura → guardar como **`unitaria-2.png`**
-
-![ReservaServiceTest](unitaria-2.png)
-
----
 
 ## Prueba end-to-end 1 — ReservaFlowE2ETest
 
@@ -106,11 +95,6 @@ Salida esperada:
 [INFO] BUILD SUCCESS
 ```
 
-Captura → guardar como **`e2e-1.png`**
-
-![ReservaFlowE2ETest](e2e-1.png)
-
----
 
 ## Prueba end-to-end 2 — AuthFlowE2ETest
 
@@ -133,20 +117,9 @@ Salida esperada:
 [INFO] BUILD SUCCESS
 ```
 
-Captura → guardar como **`e2e-2.png`**
-
-![AuthFlowE2ETest](e2e-2.png)
-
----
 
 ## Notas
 
-- Si un comando te muestra `Tests run: 0`, revisa que estés parado en la
-  carpeta `backend/` (no en la raíz del proyecto ni dentro de `src`).
-- Si quieres una captura más vistosa que la terminal, en VS Code con el
+- Si se quiere una visualizacion mas graficas, en VS Code con el
   **Extension Pack for Java** instalado puedes usar el panel **Testing**
-  (ícono de matraz en la barra lateral izquierda), correr la clase desde ahí
-  y capturar el árbol con los checks verdes en vez del texto de terminal.
-- No hace falta correr las 4 pruebas juntas para las capturas — de hecho es
-  mejor una por una, así cada imagen prueba una sola clase sin ruido de las
-  demás.
+  (ícono de matraz en la barra lateral izquierda), nos dara como resultado un árbol con los checks verdes en vez del texto de terminal.
