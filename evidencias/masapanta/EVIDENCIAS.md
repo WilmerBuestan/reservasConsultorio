@@ -1,6 +1,6 @@
 # Evidencias — Masapanta
 
-Mi parte: 2 pruebas end-to-end de frontend (Cypress), simulando un usuario
+Mi parte: 4 pruebas end-to-end de frontend (Cypress), simulando un usuario
 real haciendo clic en la aplicación. Este documento explica qué prueba es
 cada una, el comando exacto para correrla, y el resultado esperado. Las
 capturas referenciadas abajo están en esta misma carpeta.
@@ -9,6 +9,8 @@ capturas referenciadas abajo están en esta misma carpeta.
 
 - [x] `e2e-1.png` — crear-reserva.cy.js
 - [x] `e2e-2.png` — confirmar-reserva.cy.js
+- [x] `e2e-3.png` — rechazar-reserva.cy.js
+- [x] `e2e-4.png` — login-invalido.cy.js
 
 ---
 
@@ -108,9 +110,67 @@ Captura → guardada como **`e2e-2.png`**
 
 ---
 
+## Prueba end-to-end 3 — rechazar-reserva.cy.js
+
+Qué prueba: el mismo flujo que la prueba 2 pero para el camino contrario —
+crea una reserva pendiente por API, el admin inicia sesión, va a la pestaña
+"Reservas" y hace click en "Rechazar" en la fila correspondiente. Verifica
+que el estado cambia a "Rechazada" y que los botones de acción desaparecen
+de esa fila.
+
+Archivo: `frontend/cypress/e2e/rechazar-reserva.cy.js`
+
+Comando:
+```bash
+npx cypress run --spec "cypress/e2e/rechazar-reserva.cy.js"
+```
+
+Salida esperada:
+```
+Rechazar reserva como admin
+  ✓ el admin puede iniciar sesion y rechazar una reserva pendiente
+
+1 passing
+```
+
+Captura → guardada como **`e2e-3.png`**
+
+![rechazar-reserva.cy.js](e2e-3.png)
+
+---
+
+## Prueba end-to-end 4 — login-invalido.cy.js
+
+Qué prueba: el camino negativo del login — intenta iniciar sesión con el
+email correcto (`admin@reservas.com`) pero una contraseña incorrecta.
+Verifica que se muestra el toast de error `"Credenciales inválidas"` (el
+mensaje real que devuelve `AuthController`) y que la aplicación **no**
+navega a `/dashboard`, quedando en la pantalla de login.
+
+Archivo: `frontend/cypress/e2e/login-invalido.cy.js`
+
+Comando:
+```bash
+npx cypress run --spec "cypress/e2e/login-invalido.cy.js"
+```
+
+Salida esperada:
+```
+Login con credenciales invalidas
+  ✓ muestra un error y no deja entrar al dashboard con la contraseña incorrecta
+
+1 passing
+```
+
+Captura → guardada como **`e2e-4.png`**
+
+![login-invalido.cy.js](e2e-4.png)
+
+---
+
 ## Notas
 
-- Para correr ambas pruebas juntas: `npx cypress run` (sin `--spec`).
+- Para correr las 4 pruebas juntas: `npx cypress run` (sin `--spec`).
 - En modo interactivo, mejor para depurar: `npx cypress open`.
 - Si Cypress falla al arrancar con un error tipo `bad option: --smoke-test`,
   revisa que la variable de entorno `ELECTRON_RUN_AS_NODE` no esté seteada en
